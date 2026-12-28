@@ -1,0 +1,1 @@
+function htSet(n){var r=document.documentElement;r.setAttribute("data-ht",n);r.style.setProperty("color-scheme",n,"important")}try{if(localStorage.getItem("ht-theme")==="light")htSet("light")}catch(e){}document.documentElement.classList.add("js")
