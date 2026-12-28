@@ -398,3 +398,9 @@ body{padding-top:0}
   .top .logo b,.top .brand b{font-size:16px}
   h1{font-size:30px!important}
 }
+
+/* „ქვემოთ“ ისარს თავისი ადგილი აქვს და ტექსტს აღარ ედება */
+@media(min-width:761px){
+  .hero{padding-bottom:96px!important}
+  .hero .in{padding-bottom:0!important}
+}
